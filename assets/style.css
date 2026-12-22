@@ -115,14 +115,14 @@ img { max-width: 100%; height: auto; display: block; }
 
 .post-card .thumb {
   display: block;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 1200 / 630;
+  align-self: center;
   overflow: hidden;
   background: #eef1f4;
 }
 .post-card .thumb img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
   transition: transform 0.35s ease;
 }
 .post-card:hover .thumb img { transform: scale(1.03); }
